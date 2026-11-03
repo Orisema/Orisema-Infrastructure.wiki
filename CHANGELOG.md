@@ -1,0 +1,141 @@
+# Changelog
+
+Todas as mudanças relevantes deste projeto são registradas neste arquivo. O
+formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o
+versionamento usa SemVer com identificadores de pré-lançamento.
+
+## [Unreleased]
+
+## [0.1.0-alpha.5] - 2026-10-31
+
+### Adicionado
+
+- `update plan` somente leitura, que reconhece como candidato apenas drift
+  exclusivo de imagem com ownership válido e healthcheck declarado.
+- `update prepare`, que repete a inspeção e persiste uma intenção `PENDING`
+  vinculada à identidade do contêiner e ao fingerprint determinístico do plano,
+  sem modificar o runtime.
+- `update authorize`, com confirmação textual exata, validade de cinco minutos
+  e revalidação integral antes da transição atômica para `PREPARING`.
+- `update apply`, que revalida a intenção autorizada, persiste cada fronteira
+  antes da mutação, preserva o contêiner anterior e cria um candidato ainda não
+  verificado, sem limpeza ou rollback automáticos.
+- `update verify`, que revalida candidato e unidade anterior, persiste
+  observações explícitas e decide durablemente `COMPLETED` ou
+  `RECOVERY_REQUIRED` somente diante de evidência terminal.
+- `update rollback` e `rollback-verify`, com nova confirmação, revalidação de
+  identidade/ownership e restauração apenas do contêiner anterior preservado.
+- Backup privado, limitado e verificado de manifesto e histórico operacional
+  opcional, com restore somente em destino ausente e sem ativar journals.
+- Registry SSH local privado, autenticação por chave externa, host keys
+  estritas, timeouts, cancelamento e ProxyJump de até três hops.
+- `remote status` e `remote logs` somente leitura, com comandos allowlisted,
+  ownership exato, limites de saída e audit local durável `START`/`RESULT`.
+
+### Validação
+
+- Laboratórios cobrem update saudável/falho, rollback manual, concorrência,
+  interrupção, corrupção e restore sem sobrescrita.
+- Topologias reais de `sshd` validam autenticação, host key inválida,
+  ProxyJump, rota previamente disponível, inspeção pelo salto e perda do alvo.
+- Fluxo local isolado passou com Podman 4.9.3 rootless; Ubuntu 22.04 e 24.04
+  permanecem na matriz automatizada. Fedora, CGNAT/VPN real e ARM64 nativo não
+  são declarados validados.
+
+### Documentação
+
+- Estado da Alpha 4 reconciliado com a persistência de decisões publicada e
+  roadmap estendido para os gates conservadores da Alpha 5.
+- Arquitetura, CLI, instalação, compatibilidade, limitações, backup e SSH
+  reconciliados com a conclusão da Fase 2.
+
+## [0.1.0-alpha.4] - 2026-10-29
+
+### Adicionado
+
+- Primeiro contrato durável para operações multi-etapa, com snapshots
+  atômicos, máquina de estados validada e avaliação conservadora de
+  interrupções.
+- Exclusão de operações ativas por aplicação e listagem determinística,
+  falhando fechado diante de qualquer snapshot inválido.
+- Comando `operation diagnose` somente leitura para identificar operações
+  incompletas e intervenção obrigatória sem consultar o runtime.
+- Contrato estruturado de recursos managed/external/unknown e revalidação
+  fail-closed de identidade, escopo e ownership.
+- Avaliador determinístico de saúde pós-operação com timeout, falhas
+  consecutivas e resultados inconclusivos explícitos.
+- Persistência atômica da política, observações e avaliação de saúde vinculada
+  ao estado `VERIFYING`, com recomputação fail-closed na leitura.
+- Decisão pura pós-verificação para `WAIT`, `COMPLETE`,
+  `RECOVERY_REQUIRED` ou `BLOCKED`, condicionada a evidência fresca de recursos.
+- Commit atômico e auditável de decisões elegíveis `COMPLETE` e
+  `RECOVERY_REQUIRED`, com recarga sob lock, evidência observada persistida e
+  rejeição fail-closed de decisões duplicadas, concorrentes ou adulteradas.
+
+### Limitações
+
+- Ainda não há comando público de update, retomada ou rollback; a avaliação é
+  somente leitura e sempre exige intervenção para operações incompletas.
+
+## [0.1.0-alpha.3] - 2026-10-29
+
+### Adicionado
+
+- Especificação e laboratório executável de atualização conservadora,
+  verificação de saúde, falha parcial e rollback de aplicação.
+- Evidência de preservação de contêiner e volume externos ao alvo.
+
+### Limitações
+
+- O laboratório não é um comando público da CLI e não restaura dados.
+- Estados interrompidos exigem inspeção manual até existir journal durável e
+  reconciliação específicos para update.
+
+## [0.1.0-alpha.2] - 2026-10-29
+
+### Adicionado
+
+- Contrato `orisema.dev/v1alpha2` com `kind: Application` e migração explícita
+  a partir de `v1alpha1`.
+- Bind loopback obrigatório e explícito para portas, com comparação de drift.
+- Política formal de campos rejeitados, saída humana e exit codes.
+
+### Compatibilidade
+
+- Manifestos `v1alpha1` continuam legíveis sem mudança silenciosa de semântica.
+- Environment, secrets, volumes, permissões customizadas e `--output json`
+  permanecem fora do contrato e falham fechado.
+
+## [0.1.0-alpha.1] - 2026-10-28
+
+Primeira versão experimental instalável. **Não indicada para produção.**
+
+### Adicionado
+
+- CLI Linux para validar, planejar, criar e inspecionar serviços Podman locais.
+- Planejamento conservador com `CREATE`, `NOOP`, `DRIFT` e `REVIEW`.
+- Labels de ownership, confirmação explícita e bloqueio de mutações quando há
+  dúvida, drift ou conflito de nome.
+- Diagnóstico operacional, healthchecks, política limitada de restart e
+  recuperação assistida apenas por `START`, com journal e verificação.
+- Binários Linux AMD64/ARM64, checksums SHA-256 e comando `orisema version`.
+- Quick start reproduzido em Ubuntu 22.04 e 24.04.
+- Regressões práticas para conflitos de nome/porta, ownership, cancelamento,
+  runtime indisponível e concorrência de recovery.
+
+### Corrigido
+
+- Falhas de `podman run`, como porta ocupada, agora removem o contêiner
+  parcialmente criado somente após verificar seus labels de ownership.
+
+### Limitações
+
+- Consulte [Limitações conhecidas](Docs-docs-KNOWN_LIMITATIONS). Não há update,
+  rollback de aplicação/dados, backup/restore, operação remota ou suporte
+  comprovado a Docker, macOS ou Windows.
+
+[0.1.0-alpha.1]: https://github.com/Orisema/Orisema-Infrastructure/releases/tag/v0.1.0-alpha.1
+[0.1.0-alpha.2]: https://github.com/Orisema/Orisema-Infrastructure/releases/tag/v0.1.0-alpha.2
+[0.1.0-alpha.3]: https://github.com/Orisema/Orisema-Infrastructure/releases/tag/v0.1.0-alpha.3
+[0.1.0-alpha.4]: https://github.com/Orisema/Orisema-Infrastructure/releases/tag/v0.1.0-alpha.4
+[0.1.0-alpha.5]: https://github.com/Orisema/Orisema-Infrastructure/releases/tag/v0.1.0-alpha.5
