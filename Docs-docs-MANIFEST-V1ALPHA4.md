@@ -65,4 +65,5 @@ the application declares networks.
 manifest from appearing accepted while silently ignoring Alpha 7 semantics.
 
 See [RFC-0003](Docs-docs-RFC-0003-public-config-and-external-networks) for the threat
-model, runtime design and remaining gates.
+model and runtime design, and the [Alpha 7 audit](Docs-docs-ALPHA7-AUDIT) for the
+practical gate and preserved boundaries.
