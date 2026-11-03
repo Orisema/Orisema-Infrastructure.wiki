@@ -22,6 +22,7 @@
 - [Known Limitations](Docs-docs-KNOWN_LIMITATIONS)
 - [Manifest V1Alpha2](Docs-docs-MANIFEST-V1ALPHA2)
 - [Manifest V1Alpha3](Docs-docs-MANIFEST-V1ALPHA3)
+- [Manifest V1Alpha4](Docs-docs-MANIFEST-V1ALPHA4)
 - [Operational Diagnostics](Docs-docs-OPERATIONAL-DIAGNOSTICS)
 - [Phase2 Audit](Docs-docs-PHASE2-AUDIT)
 - [Planning](Docs-docs-PLANNING)
