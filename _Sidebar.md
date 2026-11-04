@@ -12,6 +12,7 @@
 - [Alpha5 Update Plan](Docs-docs-ALPHA5-UPDATE-PLAN)
 - [Alpha6 Audit](Docs-docs-ALPHA6-AUDIT)
 - [Alpha7 Audit](Docs-docs-ALPHA7-AUDIT)
+- [Alpha8 Fedora Lab](Docs-docs-ALPHA8-FEDORA-LAB)
 - [Alpha Roadmap](Docs-docs-ALPHA_ROADMAP)
 - [Architecture](Docs-docs-ARCHITECTURE)
 - [Backup Restore Design](Docs-docs-BACKUP-RESTORE-DESIGN)
