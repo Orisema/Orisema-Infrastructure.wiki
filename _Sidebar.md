@@ -34,6 +34,7 @@
 - [Rfc 0001 Agent And Service Management](Docs-docs-RFC-0001-agent-and-service-management)
 - [Rfc 0002 Secure Secrets](Docs-docs-RFC-0002-secure-secrets)
 - [Rfc 0003 Public Config And External Networks](Docs-docs-RFC-0003-public-config-and-external-networks)
+- [Rfc 0004 Configured Update And Rollback](Docs-docs-RFC-0004-configured-update-and-rollback)
 - [Ssh](Docs-docs-SSH)
 - [0001 Initial Governance](Docs-docs-adr-0001-initial-governance)
 - [0002 Independent Connectivity](Docs-docs-adr-0002-independent-connectivity)
