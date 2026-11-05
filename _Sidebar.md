@@ -14,6 +14,7 @@
 - [Alpha7 Audit](Docs-docs-ALPHA7-AUDIT)
 - [Alpha8 Audit](Docs-docs-ALPHA8-AUDIT)
 - [Alpha8 Fedora Lab](Docs-docs-ALPHA8-FEDORA-LAB)
+- [Alpha9 Audit](Docs-docs-ALPHA9-AUDIT)
 - [Alpha Roadmap](Docs-docs-ALPHA_ROADMAP)
 - [Architecture](Docs-docs-ARCHITECTURE)
 - [Backup Restore Design](Docs-docs-BACKUP-RESTORE-DESIGN)
