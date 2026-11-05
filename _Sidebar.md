@@ -40,6 +40,7 @@
 - [Rfc 0004 Configured Update And Rollback](Docs-docs-RFC-0004-configured-update-and-rollback)
 - [Rfc 0005 Operational Recovery And Doctor](Docs-docs-RFC-0005-operational-recovery-and-doctor)
 - [Rfc 0006 Signed Distribution And Installer](Docs-docs-RFC-0006-signed-distribution-and-installer)
+- [Rfc 0007 Unified Local Mutation Journal](Docs-docs-RFC-0007-unified-local-mutation-journal)
 - [Ssh](Docs-docs-SSH)
 - [0001 Initial Governance](Docs-docs-adr-0001-initial-governance)
 - [0002 Independent Connectivity](Docs-docs-adr-0002-independent-connectivity)
