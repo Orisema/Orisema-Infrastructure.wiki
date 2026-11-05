@@ -37,6 +37,7 @@
 - [Rfc 0002 Secure Secrets](Docs-docs-RFC-0002-secure-secrets)
 - [Rfc 0003 Public Config And External Networks](Docs-docs-RFC-0003-public-config-and-external-networks)
 - [Rfc 0004 Configured Update And Rollback](Docs-docs-RFC-0004-configured-update-and-rollback)
+- [Rfc 0005 Operational Recovery And Doctor](Docs-docs-RFC-0005-operational-recovery-and-doctor)
 - [Ssh](Docs-docs-SSH)
 - [0001 Initial Governance](Docs-docs-adr-0001-initial-governance)
 - [0002 Independent Connectivity](Docs-docs-adr-0002-independent-connectivity)
