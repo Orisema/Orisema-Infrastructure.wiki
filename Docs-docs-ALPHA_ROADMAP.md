@@ -238,7 +238,8 @@ os laboratórios Podman e o race detector passaram no CI. O laboratório Fedora
 
 - [x] Unificar a admissão e o journal das mutações locais `deploy`, `start` e
   `stop` ([RFC-0007](Docs-docs-RFC-0007-unified-local-mutation-journal), #145).
-- [ ] Publicar inventário verificável da CLI, contratos e limitações (#146).
+- [x] Publicar inventário verificável da CLI, contratos e limitações
+  ([inventário da CLI](Docs-docs-CLI-INVENTORY), #146).
 - [x] Exercitar encerramento abrupto, reboot e disco cheio sem perda silenciosa
   de evidência ([laboratório Alpha 10](Docs-docs-ALPHA10-FAILURE-LAB), #147).
 - [x] Tornar os próximos passos de `doctor` acionáveis e ainda somente leitura

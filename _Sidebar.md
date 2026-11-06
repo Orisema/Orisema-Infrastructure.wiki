@@ -19,6 +19,7 @@
 - [Alpha Roadmap](Docs-docs-ALPHA_ROADMAP)
 - [Architecture](Docs-docs-ARCHITECTURE)
 - [Backup Restore Design](Docs-docs-BACKUP-RESTORE-DESIGN)
+- [Cli Inventory](Docs-docs-CLI-INVENTORY)
 - [Cli](Docs-docs-CLI)
 - [Compatibility](Docs-docs-COMPATIBILITY)
 - [Controlled Update Lab](Docs-docs-CONTROLLED-UPDATE-LAB)
