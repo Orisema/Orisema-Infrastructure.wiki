@@ -9,6 +9,7 @@
 - [Manifesto](MANIFESTO)
 - [Roadmap](ROADMAP)
 - [Security](SECURITY)
+- [Alpha10 Audit](Docs-docs-ALPHA10-AUDIT)
 - [Alpha10 Failure Lab](Docs-docs-ALPHA10-FAILURE-LAB)
 - [Alpha10 Release Gate](Docs-docs-ALPHA10-RELEASE-GATE)
 - [Alpha4 Recovery Design](Docs-docs-ALPHA4-RECOVERY-DESIGN)
