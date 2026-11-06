@@ -2,6 +2,7 @@
 
 - [Home](Home)
 
+- [Agents](AGENTS)
 - [Changelog](CHANGELOG)
 - [Contributing](CONTRIBUTING)
 - [Governance](GOVERNANCE)
@@ -26,10 +27,12 @@
 - [Healthcheck Validation](Docs-docs-HEALTHCHECK-VALIDATION)
 - [Installation](Docs-docs-INSTALLATION)
 - [Known Limitations](Docs-docs-KNOWN_LIMITATIONS)
+- [Maintainer Manual](Docs-docs-MAINTAINER-MANUAL)
 - [Manifest V1Alpha2](Docs-docs-MANIFEST-V1ALPHA2)
 - [Manifest V1Alpha3](Docs-docs-MANIFEST-V1ALPHA3)
 - [Manifest V1Alpha4](Docs-docs-MANIFEST-V1ALPHA4)
 - [Operational Diagnostics](Docs-docs-OPERATIONAL-DIAGNOSTICS)
+- [Operator Agent Labs](Docs-docs-OPERATOR-AGENT-LABS)
 - [Phase2 Audit](Docs-docs-PHASE2-AUDIT)
 - [Planning](Docs-docs-PLANNING)
 - [Podman](Docs-docs-PODMAN)
