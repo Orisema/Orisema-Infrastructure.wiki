@@ -22,6 +22,7 @@
 - [Alpha Roadmap](Docs-docs-ALPHA_ROADMAP)
 - [Architecture](Docs-docs-ARCHITECTURE)
 - [Backup Restore Design](Docs-docs-BACKUP-RESTORE-DESIGN)
+- [Beta1 Public Config Lab](Docs-docs-BETA1-PUBLIC-CONFIG-LAB)
 - [Cli Inventory](Docs-docs-CLI-INVENTORY)
 - [Cli](Docs-docs-CLI)
 - [Compatibility](Docs-docs-COMPATIBILITY)
